@@ -1,0 +1,6 @@
+{
+  "name": "Pathline — AI Career OS",
+  "description": "A personal AI career companion guiding students step by step from career confusion after Class 10 and college to clarity, skills, projects, opportunities, and their first job.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
